@@ -1,6 +1,6 @@
-# REMA: Robotic Environment Manipulation Agents
+# REMA:  Proactive Multi-Agent Framework with Continuous Semantic Validation for Robust Long-Horizon Robotic Manipulation
 
-REMA (Robotic Environment Manipulation Agents) is a multi-agent framework designed for long-horizon robotic manipulation under dynamic and uncertain environments. The framework focuses on improving execution reliability through continuous semantic validation and corrective feedback during task execution.
+REMA  is a multi-agent framework designed for long-horizon robotic manipulation under dynamic and uncertain environments. The framework focuses on improving execution reliability through continuous semantic validation and corrective feedback during task execution.
 
 Unlike conventional robotic manipulation systems that validate progress only at sub-task boundaries, REMA performs proactive waypoint-level monitoring using specialized large language model (LLM) agents. This design helps reduce accumulated execution errors and improves robustness in complex manipulation scenarios such as agricultural fruit picking and long-horizon household tasks.
 
